@@ -1,0 +1,2 @@
+experiment,training_sequences,train_step,known_training_stations,known_validation_stations,validation_sequences,validation_mae,validation_rmse,validation_persistence_mae,validation_persistence_rmse,epochs_trained,unseen_test_stations,test_sequences,test_mae,test_rmse,persistence_mae,persistence_rmse
+fast_60,625307,1,20,20,172900,0.9985,2.1282,1.1595,3.1556,20,5,38790,1.0814,2.2451,1.1958,2.6654

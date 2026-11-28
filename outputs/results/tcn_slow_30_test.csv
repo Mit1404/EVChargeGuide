@@ -1,0 +1,2 @@
+experiment,test_sequences,test_mae,test_rmse,persistence_mae,persistence_rmse
+slow_30,2844810,0.2522,0.81,0.2553,0.845
