@@ -1,0 +1,2 @@
+experiment,training_sequences,validation_sequences,sequence_length,patch_length,patch_stride,number_of_patches,validation_mae,validation_rmse,persistence_mae,persistence_rmse,epochs_trained
+fast_30,791068,216875,12,3,3,4,0.6936,1.6281,0.7255,2.0823,11
