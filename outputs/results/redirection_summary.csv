@@ -1,0 +1,17 @@
+experiment,method,candidate_pool,requests,verifiable_requests,unverifiable_requests,successful_requests,overall_success_rate,common_requests,common_success_rate,redirections,redirection_rate,verifiable_redirections,successful_redirections,redirection_success_rate,redirection_required,no_alternative_found,no_alternative_rate,mean_distance_km,median_distance_km,max_distance_km,unnecessary_redirections,missed_redirections,rescued_requests,original_full_requests,success_rate_when_original_full
+slow_30,no_redirection,core,2000,1987,13,1951,98.19,1987,98.19,0,0.0,0,0,,0,0,,,,,0,36,0,36,0.0
+slow_30,persistence,core,2000,1987,13,1982,99.75,1987,99.75,35,1.75,35,35,100.0,38,3,7.89,0.53,0.37,1.3,4,2,31,36,86.11
+slow_30,ml,core,2000,1987,13,1982,99.75,1987,99.75,35,1.75,35,35,100.0,38,3,7.89,0.53,0.37,1.3,4,2,31,36,86.11
+slow_30,ml,core_plus_extended,2000,1987,13,1982,99.75,1987,99.75,35,1.75,35,35,100.0,38,3,7.89,0.43,0.36,1.3,4,2,31,36,86.11
+slow_60,no_redirection,core,2000,1982,18,1947,98.23,1982,98.23,0,0.0,0,0,,0,0,,,,,0,35,0,35,0.0
+slow_60,persistence,core,2000,1982,18,1977,99.75,1982,99.75,35,1.75,35,35,100.0,38,3,7.89,0.52,0.37,1.3,5,2,30,35,85.71
+slow_60,ml,core,2000,1982,18,1976,99.7,1982,99.7,32,1.6,32,32,100.0,35,3,8.57,0.54,0.37,1.3,3,3,29,35,82.86
+slow_60,ml,core_plus_extended,2000,1982,18,1976,99.7,1982,99.7,32,1.6,32,32,100.0,35,3,8.57,0.44,0.36,1.3,3,3,29,35,82.86
+fast_30,no_redirection,core,2000,1989,11,1798,90.4,1989,90.4,0,0.0,0,0,,0,0,,,,,0,191,0,191,0.0
+fast_30,persistence,core,2000,1989,11,1872,94.12,1989,94.12,80,4.0,80,80,100.0,193,113,58.55,3.04,2.63,4.3,6,5,74,191,38.74
+fast_30,ml,core,2000,1989,11,1872,94.12,1989,94.12,80,4.0,80,80,100.0,99,19,19.19,3.04,2.63,4.3,6,99,74,191,38.74
+fast_30,ml,core_plus_extended,2000,1989,11,1875,94.27,1989,94.27,83,4.15,83,83,100.0,99,16,16.16,3.02,2.63,4.3,6,99,77,191,40.31
+fast_60,no_redirection,core,2000,1984,16,1795,90.47,1984,90.47,0,0.0,0,0,,0,0,,,,,0,189,0,189,0.0
+fast_60,persistence,core,2000,1984,16,1868,94.15,1984,94.15,80,4.0,79,79,100.0,193,113,58.55,3.02,2.63,4.3,6,5,73,189,38.62
+fast_60,ml,core,2000,1984,16,1868,94.15,1984,94.15,80,4.0,79,79,100.0,99,19,19.19,3.02,2.63,4.3,6,98,73,189,38.62
+fast_60,ml,core_plus_extended,2000,1984,16,1871,94.3,1984,94.3,83,4.15,82,82,100.0,99,16,16.16,3.0,2.63,4.3,6,98,76,189,40.21
